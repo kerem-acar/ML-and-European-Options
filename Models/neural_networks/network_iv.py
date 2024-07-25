@@ -6,7 +6,7 @@ from sklearn.metrics import r2_score, mean_squared_error, PredictionErrorDisplay
 from sklearn.neural_network import MLPRegressor
 from sklearn.preprocessing import StandardScaler
 
-file = input("What file would you like to use? ")
+file = input("Input path to file: ")
 
 df = pd.read_csv(file)
 
