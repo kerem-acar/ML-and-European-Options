@@ -12,6 +12,7 @@ Make sure you have version 2.7 of python or newer. You can check your version by
 install the following python libraries by using these commands:
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 ```
 pip install pandas
 
@@ -25,18 +26,22 @@ pip install scikit-learn
 To use our neural network models, first run this line of code to get to the correct directory 
 
 =======
+=======
+```
+pip install pandas
+>>>>>>> 8e7754f (Update)
 
-`pip install pandas`
+pip install numpy
 
-`pip install numpy`
-
-`pip install scikit-learn`
+pip install scikit-learn
+```
 
 
 ## Running the Models
 
 To use our neural network models, first run this line of code to get to the correct directory 
 
+<<<<<<< HEAD
 >>>>>>> 1b27109 (Updated back ticks)
 `cd Models/neural_networks`
 
@@ -61,22 +66,32 @@ The first line will run the model that predicts the implied volatility, the seco
 ~/ML_and_Options/iv/IXIC/IXIC_iv.csv
 ```
 =======
+=======
+```
+cd Models/neural_networks
+```
 
-`python3 network_iv.py`
+To run the network, go to the command line and type in either one of these lines:
 
-`python3 network_price.py`
+```
+python3 network_iv.py
+>>>>>>> 8e7754f (Update)
 
-`python3 network_both.py`
+python3 network_price.py
 
+python3 network_both.py
+```
 
 The first line will run the model that predicts the implied volatility, the second will predict the mark price, and the third line will predict both. Then, you will input the name of the file that contains the dataset to be used for training and testing. Input one of these 3 lines:
 
 
-`~/ML_and_Options/iv/RUT/RUT_iv.csv`
+```
+~/ML_and_Options/iv/RUT/RUT_iv.csv
 
-`~/ML_and_Options/iv/GSPC/GSPC_iv.csv`
+~/ML_and_Options/iv/GSPC/GSPC_iv.csv
 
-`~/ML_and_Options/iv/IXIC/IXIC_iv.csv`
+~/ML_and_Options/iv/IXIC/IXIC_iv.csv
+```
 
 >>>>>>> 1b27109 (Updated back ticks)
 
