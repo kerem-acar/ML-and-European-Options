@@ -23,7 +23,7 @@ pythone network_both.py
 
 The first line will run the model that predicts the implied volatility, the second will predict the mark price, and the third line will predict both. Then, you will input the name of the file that contains the dataset to be used for training and testing. You can input one of these 3 lines:
 
-~/ML_and_Options/iv/RUT/RUT.iv_csv
+~/ML_and_Options/iv/RUT/RUT_iv.csv
 ~/ML_and_Options/iv/GSPC/GSPC_iv.csv
 ~/ML_and_Options/iv/IXIC/IXIC_iv.csv
 
