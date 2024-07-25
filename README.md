@@ -39,9 +39,9 @@ The first line will run the model that predicts the implied volatility, the seco
 
 ~/ML_and_Options/iv/IXIC/IXIC_iv.csv
 
-The first line will use the dataset that has the Russell 2000 index as the unerlying asset in the options contract, the second line will use the dataset that has the S & P 500 index as the underlying, and the third line will use the dataset that has the Nasdaq index as the underlying.
+The first line will use the dataset that has the Russell 2000 index as the underlying asset in the options contract, the second line will use the dataset that has the S & P 500 index as the underlying, and the third line will use the dataset that has the Nasdaq index as the underlying.
 
-Of course, you can use your own datasets for training, make sure to specify the path to the file. Feel free to play around with the input variables, you may have some other data features you want to include. Lastly, these models should work for options contract that have any underlying asset, due to the hyper parameter tuning. 
+Of course, you can use your own datasets for training, just make sure to specify the path to the file. Feel free to play around with the input variables, you may have some other data features you want to include. Lastly, these models should work for options contract that have any underlying asset, due to the hyper parameter tuning. 
 
 
 
