@@ -19,9 +19,9 @@ pythone network_both.py
 
 The first line will run the model that predicts the implied volatility, the second will predict the mark price, and the third line will predict both. Then, you will input the name of the file that contains the dataset to be used for training and testing. You can input one of these 3 lines:
 
-/ML_and_Options/iv/RUT/RUT.iv_csv
-/ML_and_Options/iv/GSPC/GSPC_iv.csv
-/ML_and_Options/iv/IXIC/IXIC_iv.csv
+/home/your_user_name/ML_and_Options/iv/RUT/RUT.iv_csv
+/home/your_user_name/ML_and_Options/iv/GSPC/GSPC_iv.csv
+/home/your_user_name/ML_and_Options/iv/IXIC/IXIC_iv.csv
 
 Of course, you can use your own datasets for training, make sure to specify the path to the file. Feel free to play around with the input variables, you may have some other data features you want to include. Lastly, these models should work for options contract that have any underlying asset, due to the hyper parameter tuning. 
 
