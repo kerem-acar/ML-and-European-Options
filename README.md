@@ -11,11 +11,19 @@ pip install pandas
 pip install numpy
 pip install scikit-learn
 
-Now that you have these libraries installed, you are ready to use the contents of this project. All of the folders besides the Modeling folder contain the datasets. In the iv folder, you will find the datasets that have all of the data in the other folders combined. These are the datasets we used for training. To use our models, make sure you have your own data ready in a pandas dataframe in a similar format to our datasets. Then, copy the files from the Modeling folder. There are three files in this folder, one of them is a model that predicts only option price, the other only implied volatility, and the last one both price and implied volatility. Go into the code and adjust the names of the columns as needed to match your own data. Now, you can run the code and train your own model. To run the file, go to the command line and type in 
+Now that you have these libraries installed, you are ready to use the contents of this project. All of the folders besides the Modeling folder contain the datasets. In the iv folder, you will find the datasets that have all of the data in the other folders combined. These are the datasets we used for training. To use our models, make sure you have your own data ready in a pandas dataframe in a similar format to our datasets. Then, copy the files from the Modeling folder. There are three files in this folder, one of them is a model that predicts only option price, the other only implied volatility, and the last one both price and implied volatility. Go into the code and adjust the names of the columns as needed to match your own data. Now, you can run the code and train your own model. To run the file, go to the command line and type in either one of these lines:
 
-python3 name_of_file 
+python3 network_iv.py
+python3 network_price.py
+pythone network_both.py
 
-Then, you will be prompted to input the name to the file that contains the dataset you are using for training and testing. Make sure this dataset is in the same directory as the file of the model, or you will have to type out the path to the file. Of course, feel free to play around with the input variables, you may have some other data features you want to include. Lastly, these models should work for options contract that have any underlying asset, due to the hyper parameter tuning. 
+The first line will run the model that predicts the implied volatility, the second will predict the mark price, and the third line will predict both. Then, you will input the name of the file that contains the dataset to be used for training and testing. You can input one of these 3 lines:
+
+/ML_and_Options/iv/RUT/RUT.iv_csv
+/ML_and_Options/iv/GSPC/GSPC_iv.csv
+/ML_and_Options/iv/IXIC/IXIC_iv.csv
+
+Of course, you can use your own datasets for training, and feel free to play around with the input variables, you may have some other data features you want to include. Lastly, these models should work for options contract that have any underlying asset, due to the hyper parameter tuning. 
 
 
 
