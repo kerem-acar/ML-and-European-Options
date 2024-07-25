@@ -11,33 +11,39 @@ Options are a popular financial derivative that gives its owner the right, but n
 Make sure you have version 2.7 of python or newer. You can check your version by using the command python -v at the command line. Then, 
 install the following python libraries by using these commands:
 
+```
 pip install pandas
 
 pip install numpy
 
 pip install scikit-learn
+```
 
 ## Running the Models
 
 To use our neural network models, first run this line of code to get to the correct directory 
 
-cd Models/neural_networks
+`cd Models/neural_networks`
 
 To run the network, go to the command line and type in either one of these lines:
 
+```
 python3 network_iv.py
 
 python3 network_price.py
 
 python3 network_both.py
+```
 
 The first line will run the model that predicts the implied volatility, the second will predict the mark price, and the third line will predict both. Then, you will input the name of the file that contains the dataset to be used for training and testing. Input one of these 3 lines:
 
+```
 ~/ML_and_Options/iv/RUT/RUT_iv.csv
 
 ~/ML_and_Options/iv/GSPC/GSPC_iv.csv
 
 ~/ML_and_Options/iv/IXIC/IXIC_iv.csv
+```
 
 The first line will use the dataset that has the Russell 2000 index as the underlying asset in the options contract, the second line will use the dataset that has the S & P 500 index as the underlying, and the third line will use the dataset that has the Nasdaq index as the underlying.
 
