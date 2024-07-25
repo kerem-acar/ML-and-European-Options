@@ -9,5 +9,5 @@ def remove_rows(file):
     return df
 
 df_cleaned = remove_rows(file)
-
-
+df_cleaned.to_csv(file, index=False)  # Overwrite the original CSV file
+print(f"Original file {file} has been updated with cleaned data.")
