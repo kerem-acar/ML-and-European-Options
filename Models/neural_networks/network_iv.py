@@ -21,10 +21,10 @@ X_train = scaler.transform(X_train)
 X_test = scaler.transform(X_test)
 
 param_grid = {
-    'hidden_layer_sizes': [(50,), (100,), (150,)],  # Try different sizes of hidden layers
-    'activation': ['relu', 'tanh'],  # Activation functions to try
-    'alpha': [0.0001, 0.001, 0.01],  # Regularization parameter
-    'max_iter': [1000, 1500, 2000]  # Maximum number of iterations
+    'hidden_layer_sizes': [(50,), (100,), (150,)],  
+    'activation': ['relu', 'tanh'],  
+    'alpha': [0.0001, 0.001, 0.01],  
+    'max_iter': [1000, 1500, 2000]  
 }
 
 mlp = MLPRegressor(random_state=42)
@@ -37,16 +37,12 @@ best_model = grid_search.best_estimator_
 
 y_pred = best_model.predict(X_test)
 
-# Calculate R-squared score
 r2 = r2_score(y_test, y_pred)
 print(f'R-squared: {r2:.2f}')
 
-# Calculate Mean Squared Error (MSE)
 mse = mean_squared_error(y_test, y_pred)
 print(f'Mean Squared Error (MSE): {mse:.2f}')
 
 
-
-# Plotting the prediction errors
 
 
