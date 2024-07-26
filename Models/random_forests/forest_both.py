@@ -1,7 +1,7 @@
 import pandas as pd
 from sklearn.model_selection import train_test_split, GridSearchCV
 from sklearn.ensemble import RandomForestRegressor
-from sklearn.metrics import r2_score, mean_squared_error, PredictionErrorDisplay
+from sklearn.metrics import r2_score, mean_squared_error, PredictionErrorDisplay, mean_absolute_error
 
 file = '../../iv/IXIC_iv_cleaned.csv'
 
@@ -36,3 +36,6 @@ mse = mean_squared_error(y_test, y_pred)
 r2 = r2_score(y_test, y_pred)
 print(f'Mean Squared Error (MSE): {mse:.2f}')
 print(f'R-squared: {r2:.2f}')
+
+mea = mean_absolute_error(y_test, y_pred)
+print(f'Mean Absolute Error (MEA): {mea:.2f}')
