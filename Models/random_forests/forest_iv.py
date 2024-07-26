@@ -7,7 +7,7 @@ file = '../../iv/IXIC_iv_cleaned.csv'
 
 df = pd.read_csv(file)
 
-X = df[['TIME-TO-EXPIRATION','STRIKE-PRICE']]
+X = df[['TIME-TO-EXPIRATION', 'STRIKE-PRICE', 'MARK-PRICE', 'OPEN-INTEREST', 'ADJ CLOSE']]
 y = df[['IV']]
 
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=.2)
@@ -39,3 +39,4 @@ print(f'R-squared: {r2:.2f}')
 
 mea = mean_absolute_error(y_test, y_pred)
 print(f'Mean Absolute Error (MEA): {mea:.2f}')
+

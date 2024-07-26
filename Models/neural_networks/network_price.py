@@ -10,7 +10,7 @@ file = '../../iv/IXIC_iv_cleaned.csv'
 
 df = pd.read_csv(file)
 
-X = df[['TIME-TO-EXPIRATION','STRIKE-PRICE']]
+X = df[['TIME-TO-EXPIRATION','STRIKE-PRICE', 'IV', 'OPEN-INTEREST', 'ADJ CLOSE']]
 y = df['MARK-PRICE']
 
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=.2)
