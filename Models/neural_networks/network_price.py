@@ -6,7 +6,7 @@ from sklearn.metrics import r2_score, mean_squared_error, PredictionErrorDisplay
 from sklearn.neural_network import MLPRegressor
 from sklearn.preprocessing import StandardScaler
 
-file = '../../iv/IXIC_iv_cleaned.csv'
+file = '../../iv/IXIC_final.csv'
 
 df = pd.read_csv(file)
 
@@ -45,3 +45,7 @@ print(f'Mean Squared Error (MSE): {mse:.2f}')
 
 mea = mean_absolute_error(y_test, y_pred)
 print(f'Mean Absolute Error (MEA): {mea:.2f}')
+
+
+disp = PredictionErrorDisplay.from_estimator(best_model, X, y)
+plt.show()

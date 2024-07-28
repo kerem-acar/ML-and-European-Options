@@ -1,4 +1,5 @@
 import pandas as pd
+import matplotlib.pyplot as plt
 from sklearn.model_selection import train_test_split, GridSearchCV
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import r2_score, mean_squared_error, PredictionErrorDisplay, mean_absolute_error
@@ -40,3 +41,5 @@ print(f'R-squared: {r2:.2f}')
 mea = mean_absolute_error(y_test, y_pred)
 print(f'Mean Absolute Error (MEA): {mea:.2f}')
 
+disp = PredictionErrorDisplay.from_estimator(best_rf, X, y)
+plt.show()
