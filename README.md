@@ -38,6 +38,8 @@ pip install scikit-learn
 
 ## Running the Models
 
+### Neural Network
+
 To use our neural network models, first run this line of code to get to the  
 correct directory:
 
@@ -52,12 +54,73 @@ lines:
 python3 network_iv.py
 
 python3 network_price.py
-
-python3 network_both.py
 ```
 
 The first line will run the model that predicts the implied volatility, the  
 second will predict the mark price, and the third line will predict both. The  
-program will return to you two metrics that measure the accuracy of the model,  
-the mean sqaured value and r2 score. 
+program will return to you three metrics that measure the accuracy of the model,  
+the mean sqaured error value, the mean absolute error, and the r2 score. You
+will also get a graph visualizing the error in the results of the model.
+
+### Random Forest
+
+To use our random forest models, first run this line of code to get to the 
+correct directory:
+
+```
+cd Models/random_forests
+```
+
+If you were already in the neural network directory, then run this command to
+get to the correct directory:
+
+```
+cd ../random_forests
+```
+
+Now, to run the model, go to the command line and type in either one of these 
+lines:
+
+```
+python3 forest_iv.py
+
+python3 forest_price.py
+```
+
+The first line will run the model that predicts the implied volatility, the  
+second will predict the mark price, and the third line will predict both. The  
+program will return to you three metrics that measure the accuracy of the model,  
+the mean sqaured error value, the mean absolute error, and the r2 score. You
+will also get a graph visualizing the error in the results of the model.
+
+### Gradient Boosting 
+
+To use our gradient boosting models, first run this line of code to get to the
+correct directory:
+
+```
+cd Models/gradient_boosting
+```
+
+If you were already in one of the different model directories, then use this 
+command to get to the correct directory:
+
+```
+cd ../gradient_boosting
+```
+
+Now, to run the model, go to the command line and type in either one of these 
+lines:
+
+```
+python3 gradient_iv.py
+
+python3 gradient_price.py
+```
+
+The first line will run the model that predicts the implied volatility, the  
+second will predict the mark price, and the third line will predict both. The  
+program will return to you three metrics that measure the accuracy of the model,  
+the mean sqaured error value, the mean absolute error, and the r2 score. You
+will also get a graph visualizing the error in the results of the model.
 
