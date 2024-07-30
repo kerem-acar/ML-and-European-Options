@@ -44,4 +44,4 @@ mea = mean_absolute_error(y_test, y_pred)
 print(f'Mean Absolute Error (MEA): {mea:.2f}')
 
 disp = PredictionErrorDisplay.from_estimator(best_model, X, y)
-plt.show()
+plt.savefig('gradient_iv_plot.png')
