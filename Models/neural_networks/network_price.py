@@ -47,5 +47,5 @@ mea = mean_absolute_error(y_test, y_pred)
 print(f'Mean Absolute Error (MEA): {mea:.2f}')
 
 
-disp = PredictionErrorDisplay.from_estimator(best_model, X, y)
+disp = PredictionErrorDisplay.from_estimator(best_model, X_train, y_train)
 plt.show()
