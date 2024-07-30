@@ -60,7 +60,7 @@ The first line will run the model that predicts the implied volatility, the
 second will predict the mark price, and the third line will predict both. The  
 program will return to you three metrics that measure the accuracy of the model,  
 the mean sqaured error value, the mean absolute error, and the r2 score. 
-You will also get a graph visualizing the error in the results of the model.    
+You will also get a graph visualizing the error in the results of the model.      
 
 ### Random Forest
 
@@ -91,7 +91,7 @@ The first line will run the model that predicts the implied volatility, the
 second will predict the mark price, and the third line will predict both. The  
 program will return to you three metrics that measure the accuracy of the model,  
 the mean sqaured error value, the mean absolute error, and the r2 score. 
-You will also get a graph visualizing the error in the results of the model.    
+You will also get a graph visualizing the error in the results of the model.      
 
 ### Gradient Boosting 
 
@@ -122,6 +122,6 @@ The first line will run the model that predicts the implied volatility, the
 second will predict the mark price, and the third line will predict both. The  
 program will return to you three metrics that measure the accuracy of the model,  
 the mean sqaured error value, the mean absolute error, and the r2 score. 
-You will also get a graph visualizing the error in the results of the model.    
+You will also get a graph visualizing the error in the results of the model.      
 
  
