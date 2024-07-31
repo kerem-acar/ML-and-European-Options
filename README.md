@@ -124,4 +124,27 @@ program will return to you three metrics that measure the accuracy of the model,
 the mean sqaured error value, the mean absolute error, and the r2 score. You  
 will also get a graph visualizing the error in the results of the model.        
 
- 
+## Viewing Written Report of Project
+
+In order to view the written report of this project as a pdf, first make sure  
+you are in the directory with the LaTeX file. Enter these two commands to the   
+command line.  
+
+```
+cd
+cd ML_and_Options
+```
+
+Then, install this library using this command:
+
+```
+sudo apt install texlive
+```
+
+Now, input this command to compile the LaTeX file to a pdf file that you can
+read:
+
+```
+pdflatex paper.tex
+```
+
