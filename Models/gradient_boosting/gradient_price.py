@@ -5,7 +5,7 @@ from sklearn.metrics import mean_squared_error, r2_score, mean_absolute_error, P
 from sklearn.model_selection import train_test_split, GridSearchCV
 from sklearn.ensemble import GradientBoostingRegressor
 
-file = '../../iv/RUT/RUT_iv.csv'
+file = '../../iv/RUT_final.csv'
 
 df = pd.read_csv(file)
 
