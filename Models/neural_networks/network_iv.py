@@ -6,7 +6,7 @@ from sklearn.metrics import r2_score, mean_squared_error, PredictionErrorDisplay
 from sklearn.neural_network import MLPRegressor
 from sklearn.preprocessing import StandardScaler
 
-file = '../../iv/IXIC_iv_cleaned.csv'
+file = '../../iv/IXIC_final.csv'
 
 df = pd.read_csv(file)
 
