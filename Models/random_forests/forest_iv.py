@@ -4,12 +4,12 @@ from sklearn.model_selection import train_test_split, GridSearchCV
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import r2_score, mean_squared_error, PredictionErrorDisplay, mean_absolute_error
 
-file = '../../iv/IXIC_iv_cleaned.csv'
+file = '../../iv/IXIC_final.csv'
 
 df = pd.read_csv(file)
 
 X = df[['TIME-TO-EXPIRATION', 'STRIKE-PRICE', 'MARK-PRICE', 'OPEN-INTEREST', 'ADJ CLOSE']]
-y = df[['IV']]
+y = df['IV']
 
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=.2)
 
