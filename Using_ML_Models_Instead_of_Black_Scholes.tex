@@ -10,6 +10,7 @@
 \usepackage{hyperref}  % For hyperlinks in the document
 \usepackage{natbib}    % For bibliography management
 \usepackage{fancyhdr}  % For custom headers and footers
+\usepackage{placeins}
 
 % Page margins
 \geometry{a4paper, margin=1in}
@@ -55,6 +56,7 @@ Two datasets are going to be used to train and test each model to measure how ac
 % Results
 \section{Results}
 \label{sec:results}
+
 \begin{table}[h] % [h] specifies that the table should appear "here"
     \centering % Center the table
     \begin{tabular}{|c|c|c|c|} % Define 4 columns with center alignment
@@ -67,7 +69,7 @@ Two datasets are going to be used to train and test each model to measure how ac
         \hline % Horizontal line below the second row
     \end{tabular}
     \caption{R-Squared results of deep neural network regressor} % Table caption
-    \label{tab:example} % Label for referencing the table
+    \label{tab:Network R-squared Results} % Label for referencing the table
 \end{table}
 
 \begin{table}[h] % [h] specifies that the table should appear "here"
@@ -82,7 +84,7 @@ Two datasets are going to be used to train and test each model to measure how ac
         \hline % Horizontal line below the second row
     \end{tabular}
     \caption{Mean squared error results of deep neural network regressor} % Table caption
-    \label{tab:example} % Label for referencing the table
+    \label{tab:Network MSE Results} % Label for referencing the table
 \end{table}
 
 \begin{table}[h] % [h] specifies that the table should appear "here"
@@ -97,7 +99,7 @@ Two datasets are going to be used to train and test each model to measure how ac
         \hline % Horizontal line below the second row
     \end{tabular}
     \caption{Mean absolute error results of deep neural network regressor} % Table caption
-    \label{tab:example} % Label for referencing the table
+    \label{tab:Network MEA Results} % Label for referencing the table
 \end{table}
 
 \begin{table}[h] % [h] specifies that the table should appear "here"
@@ -112,7 +114,7 @@ Two datasets are going to be used to train and test each model to measure how ac
         \hline % Horizontal line below the second row
     \end{tabular}
     \caption{R-Squared results of random forest regressor} % Table caption
-    \label{tab:example} % Label for referencing the table
+    \label{tab:Random Forest R-squared Results} % Label for referencing the table
 \end{table}
 
 \begin{table}[h] % [h] specifies that the table should appear "here"
@@ -127,7 +129,7 @@ Two datasets are going to be used to train and test each model to measure how ac
         \hline % Horizontal line below the second row
     \end{tabular}
     \caption{Mean squared error results of random forest regressor} % Table caption
-    \label{tab:example} % Label for referencing the table
+    \label{tab:Random Forest MSE Results} % Label for referencing the table
 \end{table}
 
 \begin{table}[h] % [h] specifies that the table should appear "here"
@@ -142,7 +144,7 @@ Two datasets are going to be used to train and test each model to measure how ac
         \hline % Horizontal line below the second row
     \end{tabular}
     \caption{Mean absolute error results of random forest regressor} % Table caption
-    \label{tab:example} % Label for referencing the table
+    \label{tab:Random Forest MEA Results} % Label for referencing the table
 \end{table}
 
 \begin{table}[h] % [h] specifies that the table should appear "here"
@@ -157,7 +159,7 @@ Two datasets are going to be used to train and test each model to measure how ac
         \hline % Horizontal line below the second row
     \end{tabular}
     \caption{R-Squared results of gradient boosting regressor} % Table caption
-    \label{tab:example} % Label for referencing the table
+    \label{tab:Gradient R-squared Results} % Label for referencing the table
 \end{table}
 
 \begin{table}[h] % [h] specifies that the table should appear "here"
@@ -172,7 +174,7 @@ Two datasets are going to be used to train and test each model to measure how ac
         \hline % Horizontal line below the second row
     \end{tabular}
     \caption{Mean squared error results of gradient boosting regressor} % Table caption
-    \label{tab:example} % Label for referencing the table
+    \label{tab:Gradient MSE Results} % Label for referencing the table
 \end{table}
 
 \begin{table}[h] % [h] specifies that the table should appear "here"
@@ -187,17 +189,95 @@ Two datasets are going to be used to train and test each model to measure how ac
         \hline % Horizontal line below the second row
     \end{tabular}
     \caption{Mean absolute error results of gradient boosting regressor} % Table caption
-    \label{tab:example} % Label for referencing the table
+    \label{tab:Gradient MEA Results} % Label for referencing the table
 \end{table}
 
 \begin{figure}[h] % The [h] option places the figure "here" in the text
     \centering % Center the image
-    \includegraphics[width=0.8\textwidth]{/home/kerem/ML_and_Options/results_graphs/forest_plot_iv_IXIC.png} % Adjust the width to 80% of the text width
-    \caption{Caption for the image} % Caption for the image
+    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/network_iv_plot_IXIC.png} % Adjust the width to 80% of the text width
+    \caption{Residual Error Plot of Deep Neural Network Regressor predicting IV on Dataset 1} % Caption for the image
     \label{fig:Network_IV_1} % Label for referencing the image
 \end{figure}
 
+\begin{figure}[h] % The [h] option places the figure "here" in the text
+    \centering % Center the image
+    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/network_iv_plot_RUT.png} % Adjust the width to 80% of the text width
+    \caption{Residual Error Plot of Deep Neural Network Regressor predicting IV on Dataset 2} % Caption for the image
+    \label{fig:Network_IV_2} % Label for referencing the image
+\end{figure}
 
+
+\begin{figure}[h] % The [h] option places the figure "here" in the text
+    \centering % Center the image
+    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/network_price_plot_IXIC.png} % Adjust the width to 80% of the text width
+    \caption{Residual Error Plot of Deep Neural Network Regressor predicting Price on Dataset 1} % Caption for the image
+    \label{fig:Network_Price_1} % Label for referencing the image
+\end{figure}
+
+\begin{figure}[h] % The [h] option places the figure "here" in the text
+    \centering % Center the image
+    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/network_price_plot_RUT.png} % Adjust the width to 80% of the text width
+    \caption{Residual Error Plot of Deep Neural Network Regressor predicting Price on Dataset 2} % Caption for the image
+    \label{fig:Network_Price_2} % Label for referencing the image
+\end{figure}
+
+\begin{figure}[h] % The [h] option places the figure "here" in the text
+    \centering % Center the image
+    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/forest_plot_iv_IXIC.png} % Adjust the width to 80% of the text width
+    \caption{Residual Error Plot of Random Forest Regressor Predicting IV on Dataset 1} % Caption for the image
+    \label{fig:Forest_IV_1} % Label for referencing the image
+\end{figure}
+
+\begin{figure}[h] % The [h] option places the figure "here" in the text
+    \centering % Center the image
+    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/forest_plot_iv_RUT.png} % Adjust the width to 80% of the text width
+    \caption{Residual Error Plot of Random Forest Regressor Predicting IV on Dataset 2} % Caption for the image
+    \label{fig:Forest_IV_2} % Label for referencing the image
+\end{figure}
+
+\begin{figure}[h] % The [h] option places the figure "here" in the text
+    \centering % Center the image
+    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/forest_price_IXIC_plot.png} % Adjust the width to 80% of the text width
+    \caption{Residual Error Plot of Random Forest Regressor Predicting Price on Dataset 1} % Caption for the image
+    \label{fig:Forest_Price_1} % Label for referencing the image
+\end{figure}
+
+\begin{figure}[h] % The [h] option places the figure "here" in the text
+    \centering % Center the image
+    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/forest_price_RUT_plot.png} % Adjust the width to 80% of the text width
+    \caption{Residual Error Plot of Random Forest Regressor Predicting Price on Dataset 2} % Caption for the image
+    \label{fig:Forest_Price_2} % Label for referencing the image
+\end{figure}
+
+\begin{figure}[h] % The [h] option places the figure "here" in the text
+    \centering % Center the image
+    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/gradient_plot_iv_IXIC.png} % Adjust the width to 80% of the text width
+    \caption{Residual Error Plot of Gradient Boosting Regressor Predicting IV on Dataset 1} % Caption for the image
+    \label{fig:Gradient_IV_1} % Label for referencing the image
+\end{figure}
+
+\begin{figure}[h] % The [h] option places the figure "here" in the text
+    \centering % Center the image
+    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/gradient_plot_iv_RUT.png} % Adjust the width to 80% of the text width
+    \caption{Residual Error Plot of Gradient Boosting Regressor Predicting IV on Dataset 2} % Caption for the image
+    \label{fig:Gradient_IV_2} % Label for referencing the image
+\end{figure}
+
+\begin{figure}[h] % The [h] option places the figure "here" in the text
+    \centering % Center the image
+    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/gradient_price_IXIC_plot.png} % Adjust the width to 80% of the text width
+    \caption{Residual Error Plot of Gradient Boosting Regressor Predicting Price on Dataset 1} % Caption for the image
+    \label{fig:Gradient_Price_1} % Label for referencing the image
+\end{figure}
+
+\begin{figure}[h] % The [h] option places the figure "here" in the text
+    \centering % Center the image
+    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/gradient_price_RUT_plot.png} % Adjust the width to 80% of the text width
+    \caption{Residual Error Plot of Gradient Boosting Regressor Predicting Price on Dataset 2} % Caption for the image
+    \label{fig:Gradient_Price_2} % Label for referencing the image
+\end{figure}
+
+\FloatBarrier
 % Discussion
 \section{Discussion}
 \label{sec:discussion}
