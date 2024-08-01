@@ -11,7 +11,6 @@
 \usepackage{natbib}    % For bibliography management
 \usepackage{fancyhdr}  % For custom headers and footers
 \usepackage{placeins}
-\usepackage{float}
 % Page margins
 \geometry{a4paper, margin=1in}
 
@@ -19,12 +18,12 @@
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{Kerem Acar}
-\fancyhead[C]{Utilizing Machine Learning Models to Overcome the Limitations of the Black-Scholes Model}
+\fancyhead[C]{Utilizing Machine Learning Models to Predict Implied Volatility and Mark Price of European Options}
 \fancyhead[R]{07/31/24}
 \fancyfoot[C]{\thepage}
 
 % Title information
-\title{Utilizing Machine Learning Models to Overcome the Limitations of the Black-Scholes Model}
+\title{Utilizing Machine Learning Models to Predict Implied Volatility and Mark Price of European Options}
 \author{Kerem Acar \\
         \texttt{kerem.acar789@gmail.com}}
 \date{\today}
@@ -194,14 +193,14 @@ Two datasets are going to be used to train and test each model to measure how ac
 
 \begin{figure}[h] % The [h] option places the figure "here" in the text
     \centering % Center the image
-    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/network_iv_plot_IXIC.png} % Adjust the width to 80% of the text width
+    \includegraphics[width=0.8\textwidth]{/home/kerem/ML_and_Options/results_graphs/network_iv_plot_IXIC.png} % Adjust the width to 80% of the text width
     \caption{Residual Error Plot of Deep Neural Network Regressor predicting IV on Dataset 1} % Caption for the image
     \label{fig:Network_IV_1} % Label for referencing the image
 \end{figure}
 
 \begin{figure}[h] % The [h] option places the figure "here" in the text
     \centering % Center the image
-    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/network_iv_plot_RUT.png} % Adjust the width to 80% of the text width
+    \includegraphics[width=0.8\textwidth]{/home/kerem/ML_and_Options/results_graphs/network_iv_plot_RUT.png} % Adjust the width to 80% of the text width
     \caption{Residual Error Plot of Deep Neural Network Regressor predicting IV on Dataset 2} % Caption for the image
     \label{fig:Network_IV_2} % Label for referencing the image
 \end{figure}
@@ -209,70 +208,70 @@ Two datasets are going to be used to train and test each model to measure how ac
 
 \begin{figure}[h] % The [h] option places the figure "here" in the text
     \centering % Center the image
-    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/network_price_plot_IXIC.png} % Adjust the width to 80% of the text width
+    \includegraphics[width=0.8\textwidth]{/home/kerem/ML_and_Options/results_graphs/network_price_plot_IXIC.png} % Adjust the width to 80% of the text width
     \caption{Residual Error Plot of Deep Neural Network Regressor predicting Price on Dataset 1} % Caption for the image
     \label{fig:Network_Price_1} % Label for referencing the image
 \end{figure}
 
 \begin{figure}[h] % The [h] option places the figure "here" in the text
     \centering % Center the image
-    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/network_price_plot_RUT.png} % Adjust the width to 80% of the text width
+    \includegraphics[width=0.8\textwidth]{/home/kerem/ML_and_Options/results_graphs/network_price_plot_RUT.png} % Adjust the width to 80% of the text width
     \caption{Residual Error Plot of Deep Neural Network Regressor predicting Price on Dataset 2} % Caption for the image
     \label{fig:Network_Price_2} % Label for referencing the image
 \end{figure}
 
 \begin{figure}[h] % The [h] option places the figure "here" in the text
     \centering % Center the image
-    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/forest_plot_iv_IXIC.png} % Adjust the width to 80% of the text width
+    \includegraphics[width=0.8\textwidth]{/home/kerem/ML_and_Options/results_graphs/forest_plot_iv_IXIC.png} % Adjust the width to 80% of the text width
     \caption{Residual Error Plot of Random Forest Regressor Predicting IV on Dataset 1} % Caption for the image
     \label{fig:Forest_IV_1} % Label for referencing the image
 \end{figure}
 
 \begin{figure}[h] % The [h] option places the figure "here" in the text
     \centering % Center the image
-    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/forest_plot_iv_RUT.png} % Adjust the width to 80% of the text width
+    \includegraphics[width=0.8\textwidth]{/home/kerem/ML_and_Options/results_graphs/forest_plot_iv_RUT.png} % Adjust the width to 80% of the text width
     \caption{Residual Error Plot of Random Forest Regressor Predicting IV on Dataset 2} % Caption for the image
     \label{fig:Forest_IV_2} % Label for referencing the image
 \end{figure}
 
 \begin{figure}[h] % The [h] option places the figure "here" in the text
     \centering % Center the image
-    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/forest_price_IXIC_plot.png} % Adjust the width to 80% of the text width
+    \includegraphics[width=0.8\textwidth]{/home/kerem/ML_and_Options/results_graphs/forest_price_IXIC_plot.png} % Adjust the width to 80% of the text width
     \caption{Residual Error Plot of Random Forest Regressor Predicting Price on Dataset 1} % Caption for the image
     \label{fig:Forest_Price_1} % Label for referencing the image
 \end{figure}
 
 \begin{figure}[h] % The [h] option places the figure "here" in the text
     \centering % Center the image
-    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/forest_price_RUT_plot.png} % Adjust the width to 80% of the text width
+    \includegraphics[width=0.8\textwidth]{/home/kerem/ML_and_Options/results_graphs/forest_price_RUT_plot.png} % Adjust the width to 80% of the text width
     \caption{Residual Error Plot of Random Forest Regressor Predicting Price on Dataset 2} % Caption for the image
     \label{fig:Forest_Price_2} % Label for referencing the image
 \end{figure}
 
 \begin{figure}[h] % The [h] option places the figure "here" in the text
     \centering % Center the image
-    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/gradient_plot_iv_IXIC.png} % Adjust the width to 80% of the text width
+    \includegraphics[width=0.8\textwidth]{/home/kerem/ML_and_Options/results_graphs/gradient_plot_iv_IXIC.png} % Adjust the width to 80% of the text width
     \caption{Residual Error Plot of Gradient Boosting Regressor Predicting IV on Dataset 1} % Caption for the image
     \label{fig:Gradient_IV_1} % Label for referencing the image
 \end{figure}
 
 \begin{figure}[h] % The [h] option places the figure "here" in the text
     \centering % Center the image
-    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/gradient_plot_iv_RUT.png} % Adjust the width to 80% of the text width
+    \includegraphics[width=0.8\textwidth]{/home/kerem/ML_and_Options/results_graphs/gradient_plot_iv_RUT.png} % Adjust the width to 80% of the text width
     \caption{Residual Error Plot of Gradient Boosting Regressor Predicting IV on Dataset 2} % Caption for the image
     \label{fig:Gradient_IV_2} % Label for referencing the image
 \end{figure}
 
 \begin{figure}[h] % The [h] option places the figure "here" in the text
     \centering % Center the image
-    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/gradient_price_IXIC_plot.png} % Adjust the width to 80% of the text width
+    \includegraphics[width=0.8\textwidth]{/home/kerem/ML_and_Options/results_graphs/gradient_price_IXIC_plot.png} % Adjust the width to 80% of the text width
     \caption{Residual Error Plot of Gradient Boosting Regressor Predicting Price on Dataset 1} % Caption for the image
     \label{fig:Gradient_Price_1} % Label for referencing the image
 \end{figure}
 
 \begin{figure}[h] % The [h] option places the figure "here" in the text
     \centering % Center the image
-    \includegraphics[width=0.8\textwidth]{/../../ML_and_Options/results_graphs/gradient_price_RUT_plot.png} % Adjust the width to 80% of the text width
+    \includegraphics[width=0.8\textwidth]{/home/kerem/ML_and_Options/results_graphs/gradient_price_RUT_plot.png} % Adjust the width to 80% of the text width
     \caption{Residual Error Plot of Gradient Boosting Regressor Predicting Price on Dataset 2} % Caption for the image
     \label{fig:Gradient_Price_2} % Label for referencing the image
 \end{figure}
