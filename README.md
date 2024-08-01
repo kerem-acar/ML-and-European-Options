@@ -145,6 +145,8 @@ Now, input this command to compile the LaTeX file to a pdf file that you can
 read:
 
 ```
-pdflatex paper.tex
+pdflatex Using_ML_Models_Instead_of_Black_Scholes.tex
 ```
+
+
 
