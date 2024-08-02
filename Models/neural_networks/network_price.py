@@ -21,10 +21,10 @@ X_train = scaler.transform(X_train)
 X_test = scaler.transform(X_test)
 
 param_grid = {
-    'hidden_layer_sizes': [(50,), (100,), (150,)],  
-    'activation': ['relu', 'tanh'],  
-    'alpha': [0.0001, 0.001, 0.01],
-    'max_iter': [1000, 1500, 2000]  
+    'hidden_layer_sizes': [(100,],  
+    'activation': ['relu'],  
+    'alpha': [0.0001, 0.01],
+    'max_iter': [1000, 1500]  
 }
 
 mlp = MLPRegressor(random_state=42)
