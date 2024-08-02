@@ -145,7 +145,7 @@ Now, input this command to compile the LaTeX file to a pdf file that you can
 read:
 
 ```
-pdflatex Utilizing_ML_Models_to_Predict_Option_Pricing_and_Implied_Volatility_paper.tex
+pdflatex Utilizing_ML_Models_to_Predict_Option_Pricing_and_Implied_Volatility.tex
 ```
 
 ## Viewing Main Project Slides and Side Project Slides
