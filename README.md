@@ -145,8 +145,31 @@ Now, input this command to compile the LaTeX file to a pdf file that you can
 read:
 
 ```
-pdflatex Using_ML_Models_Instead_of_Black_Scholes.tex
+pdflatex Utilizing_ML_Models_to_Predict_Option_Pricing_and_Implied_Volatility_paper.tex
 ```
 
+## Viewing Main Project Slides and Side Project Slides
+
+In order to view the main project slides, first make sure you are in the  
+correct directory. Enter these two commands to get to the correct directory:  
+
+```
+cd
+cd ML_and_Options
+```
+
+Then input this command to convert the main project slides to a pdf so you can  
+view them:
+
+```
+soffice --headless --convert-to pdf Utilizing_ML_Models_to_Predict_Option_Pricing_and_Implied_Volatility.odp
+```
+
+Finally, you can input this command to convert the side project slides to a pdf  
+so you can view them:
+
+```
+soffice --headless --convert-to pdf Integral_and_Differential_Calculus.odp
+```
 
 
